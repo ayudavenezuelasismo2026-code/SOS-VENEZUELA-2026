@@ -1,0 +1,6 @@
+{
+  "name": "SOS Venezuela",
+  "description": "Fondo de ayuda humanitaria y reporte de donaciones de emergencia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
